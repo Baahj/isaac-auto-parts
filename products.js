@@ -1,5 +1,5 @@
 /* =====================================================================
-   ISAAC AUTO PARTS — PRODUCT CATALOG
+   BLACK LOYAL AUTO PARTS & LOGISTICS — PRODUCT CATALOG
    ---------------------------------------------------------------------
    HOW TO EDIT (no coding knowledge needed):
    • To ADD a product: copy one block { ... }, paste it below, and change
